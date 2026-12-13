@@ -1,0 +1,40 @@
+import { VendorPartner } from '../types/gallery';
+
+export const VENDOR_PARTNERS: VendorPartner[] = [
+  {
+    id: 'atelier-kintsugi',
+    name: 'Atelier Lumière Framing Co.',
+    city: 'Downtown Design District · 2.4 mi away',
+    rating: 4.9,
+    reviewCount: 318,
+    turnaround: '48-hour print & mount',
+    specialties: ['5-Panel Split Canvas', 'Museum Anti-Glare Glass', 'Brushed Brass Frames'],
+    startingPriceUsd: 89,
+    verified: true,
+    badge: 'Master Framer',
+  },
+  {
+    id: 'forma-horology',
+    name: 'Forma Print & Horology Studio',
+    city: 'Arts Quarter · 4.1 mi away',
+    rating: 4.8,
+    reviewCount: 214,
+    turnaround: '3-day custom install',
+    specialties: ['Oversized Luxury Clocks', '3D Acrylic Timepieces', 'Staircase Wall Layouts'],
+    startingPriceUsd: 115,
+    verified: true,
+    badge: 'Clock Specialist',
+  },
+  {
+    id: 'monolith-press',
+    name: 'Monolith Fine Art & Canvas',
+    city: 'Westside Print Hub · 5.8 mi away',
+    rating: 4.9,
+    reviewCount: 442,
+    turnaround: 'Next-day local pickup',
+    specialties: ['Matte Black Aluminum', '11-Piece Gallery Clusters', 'Personal Photo Retouch'],
+    startingPriceUsd: 74,
+    verified: true,
+    badge: 'Top Rated',
+  },
+];
